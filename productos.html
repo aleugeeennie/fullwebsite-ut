@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Productos | UltraTechos</title>
+  <meta name="description" content="Líneas de polímeros y panel sándwich termoacústico para proyectos residenciales, comerciales e industriales." />
+  <link rel="icon" type="image/svg+xml" href="assets/logo-ultratechos.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <header class="site-header is-solid" data-header>
+    <nav class="navbar" aria-label="Navegación principal">
+      <a class="brand" href="index.html"><img src="assets/logo-ultratechos.svg" alt="UltraTechos" /></a>
+      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" data-nav-toggle><span></span><span></span><span></span></button>
+      <div class="nav-panel" data-nav-panel>
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="index.html#proceso">Proceso</a>
+        <a href="blog.html">Blog</a>
+        <a href="productos.html#faq-productos">FAQ</a>
+        <a class="btn btn--small btn--primary" href="#cotizar">Cotizar proyecto</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero container">
+      <div class="page-hero__content reveal">
+        <span class="eyebrow">Productos</span>
+        <h1>Tecnología termoacústica diseñada para durar años.</h1>
+        <p>Conoce nuestras líneas de polímeros y panel sándwich. Materiales de nueva tecnología que protegen tu inversión de goteras, calor y ruido excesivo.</p>
+        <div class="proof-pill proof-pill--dark">⭐ Ingeniería aplicada en más de 1,200 proyectos comerciales y residenciales.</div>
+        <a class="btn btn--primary" href="#cotizar">Descargar Fichas Técnicas</a>
+      </div>
+      <div class="page-hero__media reveal">
+        <img src="assets/panel-sandwich-industrial.png" alt="Panel sándwich estructural en instalación industrial" />
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Ventajas</span>
+        <h2>Menos improvisación.</h2>
+        <p>Cada línea responde a una necesidad técnica específica.</p>
+      </div>
+      <div class="value-grid">
+        <article class="value-card reveal"><span class="icon">🛡️</span><h3>Cero mantenimiento constante</h3><p>El techo de tu proyecto no aguantará una pintada más con métodos tradicionales. Nuestros polímeros son la solución definitiva.</p><a href="#galeria-productos">Ver galería</a></article>
+        <article class="value-card reveal"><span class="icon">📉</span><h3>Menos errores, menos sobrecostos</h3><p>No vendemos a ciegas. Solicitamos tu información técnica para realizar un despliegue de medidas exactas.</p><a href="#cotizar">Hablar por WhatsApp</a></article>
+        <article class="value-card reveal"><span class="icon">⚙️</span><h3>Instalación Certificada</h3><p>Te acompañamos hasta el final. Si lo requieres, definimos si incluye instalación por nosotros o por nuestra red certificada.</p><a href="#cotizar">Cotizar instalación</a></article>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="lineas">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Nuestras Soluciones</span>
+          <h2>Elige la línea técnica.</h2>
+          <p>Selecciona una solución y envíala en tu solicitud.</p>
+        </div>
+        <div class="tabs reveal" role="tablist" aria-label="Categorías de productos">
+          <button class="tab is-active" type="button" data-tab="polimeros">Polímeros</button>
+          <button class="tab" type="button" data-tab="panel">Panel Sándwich</button>
+        </div>
+
+        <div class="tab-panels">
+          <div class="tab-panel is-active" data-panel="polimeros">
+            <article class="product-detail selectable-card" data-selectable="Polímeros Línea 1 y 2">
+              <img src="assets/casa-techo-protegido.png" loading="lazy" alt="Casa con sistema de polímeros termoacústicos" />
+              <div>
+                <span class="badge">🔹 Polímeros</span>
+                <h3>Polímeros (Línea 1 y 2)</h3>
+                <ul class="check-list">
+                  <li>Ideal para residencias de alto nivel y casas de playa</li>
+                  <li>Alta resistencia a la intemperie</li>
+                  <li>Reducción térmica comprobada</li>
+                  <li>Diseño estético y funcional</li>
+                </ul>
+                <button class="btn btn--outline select-btn" type="button">Ver detalles técnicos</button>
+              </div>
+            </article>
+          </div>
+          <div class="tab-panel" data-panel="panel">
+            <article class="product-detail selectable-card" data-selectable="Panel Sándwich Línea Única">
+              <img src="assets/panel-sandwich-industrial.png" loading="lazy" alt="Panel sándwich estructural para bodega industrial" />
+              <div>
+                <span class="badge">🔸 Panel Sándwich</span>
+                <h3>Panel Sándwich (Línea Única)</h3>
+                <ul class="check-list">
+                  <li>Ideal para bodegas y naves industriales</li>
+                  <li>Aislamiento acústico para maquinaria/lluvia</li>
+                  <li>Alta capacidad de carga estructural</li>
+                  <li>Cortes a la medida del proyecto</li>
+                </ul>
+                <button class="btn btn--outline select-btn" type="button">Ver detalles técnicos</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="galeria-productos">
+      <div class="section-head reveal">
+        <span class="eyebrow">Galería</span>
+        <h2>Techos en contexto real.</h2>
+        <p>Producto, obra e ingeniería en una misma decisión.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-item reveal"><img src="assets/hero-instalacion-techo.png" loading="lazy" alt="Instalación sobre techo metálico" /><figcaption>Instalación residencial</figcaption></figure>
+        <figure class="gallery-item reveal"><img src="assets/techo-residencial-polimero.png" loading="lazy" alt="Techo residencial con polímero" /><figcaption>Polímero residencial</figcaption></figure>
+        <figure class="gallery-item reveal"><img src="assets/ingenieria-techo-planos.png" loading="lazy" alt="Ingeniería y planos de techo" /><figcaption>Ingeniería de valor</figcaption></figure>
+        <figure class="gallery-item reveal"><img src="assets/instalador-panel-termoacustico.png" loading="lazy" alt="Especialista con taladro sobre panel" /><figcaption>Instalación técnica</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="faq-productos">
+      <div class="container faq-wrap">
+        <div class="section-head reveal"><span class="eyebrow">FAQ</span><h2>Para especificar mejor.</h2><p>Resuelve dudas antes de solicitar costo.</p></div>
+        <div class="faq-list reveal">
+          <details class="faq-item"><summary>¿Cuál línea me conviene?</summary><p>Depende del tipo de proyecto, etapa de obra, medidas, exposición y necesidad termoacústica.</p></details>
+          <details class="faq-item"><summary>¿Pueden cotizar con medidas?</summary><p>Sí. Para mayor precisión, también podemos trabajar con planos del proyecto.</p></details>
+          <details class="faq-item"><summary>¿Incluyen instalación?</summary><p>Según la evaluación, puede incluir instalación propia o red de instaladores certificados.</p></details>
+          <details class="faq-item"><summary>¿Atienden proyectos industriales?</summary><p>Sí. El panel sándwich está orientado a bodegas, naves industriales y aplicaciones de mayor capacidad.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container contact" id="cotizar">
+      <div class="contact__content reveal">
+        <span class="eyebrow">Cotización</span>
+        <h2>Obtén un costo estimado por medidas</h2>
+        <p>Evita las compras mal informadas. Déjanos hacer la ingeniería de tu techo.</p>
+      </div>
+      <form class="lead-form reveal" data-lead-form>
+        <label>Nombre completo<input type="text" name="nombre" required /></label>
+        <label>Correo<input type="email" name="correo" required /></label>
+        <label>Teléfono<input type="tel" name="telefono" required /></label>
+        <label>¿Para cuándo es el proyecto?<input type="text" name="fecha" placeholder="Ej. este trimestre" /></label>
+        <label>¿Qué solución le interesa?
+          <select name="categoria" required>
+            <option value="">Seleccionar</option>
+            <option>Polímeros</option>
+            <option>Panel Sándwich</option>
+            <option>No estoy seguro</option>
+          </select>
+        </label>
+        <label>Mensaje<textarea name="mensaje" rows="4" placeholder="Medidas, ubicación o etapa de construcción"></textarea></label>
+        <label class="legal"><input type="checkbox" required /> Acepto que me contacten con información relacionada a mi solicitud.</label>
+        <button class="btn btn--primary btn--full" type="submit">Cotizar mi proyecto</button>
+      </form>
+    </section>
+  </main>
+
+  <a class="wa-float" href="#cotizar" aria-label="Cotiza por WhatsApp"><span>Cotiza</span></a>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><img src="assets/logo-ultratechos.svg" alt="UltraTechos" /><p>Tu socio técnico en soluciones de techado, no un proveedor más.</p></div>
+      <nav aria-label="Footer"><a href="index.html">Inicio</a><a href="index.html#nosotros">Nosotros</a><a href="productos.html">Productos</a><a href="index.html#contacto">Contacto</a></nav>
+      <div><p><strong>Email:</strong> jpmafla@ultratechos.com</p><p><strong>Ubicación:</strong> San José, Costa Rica</p><p><strong>Redes:</strong> FB / IG</p></div>
+      <div><a href="#">Aviso de privacidad</a><p>Desarrollado por <a href="https://dinametra.com/" target="_blank" rel="noopener">Dinametra.com</a></p></div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
